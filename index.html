@@ -1,170 +1,149 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>برنامه ۹ روزه تا کنکور ❤️</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>مسیر من | داشبورد اهداف یک‌ساله</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="صفحه اصلی">
+        <span class="brand-mark">M</span>
+        <span><strong>مسیر من</strong><small>داشبورد اهداف شخصی</small></span>
+      </a>
+      <nav class="side-nav" aria-label="منوی اصلی">
+        <a class="nav-link active" href="#overview" data-section="overview"><span>◫</span> نمای کلی</a>
+        <a class="nav-link" href="#goals" data-section="goals"><span>◎</span> اهداف من</a>
+        <a class="nav-link" href="#tasks" data-section="tasks"><span>☑</span> برنامه و کارها</a>
+        <a class="nav-link" href="#semesters" data-section="semesters"><span>▤</span> دو ترم من</a>
+      </nav>
+      <div class="sidebar-note">
+        <span class="note-icon">✦</span>
+        <strong>قدم‌های کوچک،</strong>
+        <p>در طول زمان نتیجه‌های بزرگ می‌سازند.</p>
+      </div>
+      <div class="sidebar-footer">نسخه شخصی · ۱۴۰۵–۱۴۰۶</div>
+    </aside>
 
-<header class="hero">
-    <div class="fire">🔥</div>
-    <h1>برنامه ۹ روزه تا کنکور</h1>
-    <p>فقط اجرا — بدون استرس، بدون بهانه، بدون توقف</p>
-    <div class="reason">❤️ به خاطر مائده</div>
-</header>
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="todayLabel">داشبورد شخصی</p>
+          <h1 id="greeting">به مسیرت خوش اومدی</h1>
+        </div>
+        <button class="ghost-button" id="resetButton" type="button" title="پاک کردن اطلاعات ذخیره‌شده">بازنشانی</button>
+      </header>
 
-<section class="progress-box">
-    <h2>🏆 میزان پیشرفت</h2>
-    <div class="progress-bar">
-        <div id="progress"></div>
-    </div>
-    <p id="progressText">۰٪ انجام شده</p>
-</section>
+      <section id="overview" class="page-section">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <span class="hero-kicker">MY YEAR · 1405–1406</span>
+            <h2>هر روز، یک قدم<br>نزدیک‌تر به هدف‌هات.</h2>
+            <p>پیشرفتت رو ثبت کن، مسیرت رو ببین و با آرامش ادامه بده.</p>
+            <a class="primary-button" href="#goals">مشاهده اهداف <span>←</span></a>
+          </div>
+          <div class="hero-orbit" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="orbit-core"><span>MY</span><strong>YEAR</strong></div>
+            <i class="orbit-dot dot-one"></i><i class="orbit-dot dot-two"></i><i class="orbit-dot dot-three"></i>
+          </div>
+        </div>
 
-<main id="days">
+        <div class="stats-grid">
+          <article class="stat-card">
+            <div class="stat-icon purple">◎</div><span class="stat-label">پیشرفت کل اهداف</span>
+            <strong class="stat-value" id="overallPercent">۰٪</strong><small>بر اساس کارهای ثبت‌شده</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon green">✓</div><span class="stat-label">کارهای انجام‌شده</span>
+            <strong class="stat-value" id="completedCount">۰</strong><small>از مجموع کارها</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon orange">◎</div><span class="stat-label">اهداف فعال</span>
+            <strong class="stat-value" id="activeGoals">۷</strong><small>اهداف یک‌ساله</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon blue">▦</div><span class="stat-label">کارهای باقی‌مانده</span>
+            <strong class="stat-value" id="remainingCount">۰</strong><small>برای ادامه مسیر</small>
+          </article>
+        </div>
 
-    <section class="day day1">
-        <h2>🟥 روز اول | جغرافیا + روانشناسی + منطق</h2>
-        <ul>
-            <li><label><input type="checkbox"> جغرافیای دوازدهم</label></li>
-            <li><label><input type="checkbox"> جغرافیای یازدهم</label></li>
-            <li><label><input type="checkbox"> جغرافیای دهم</label></li>
-            <li><label><input type="checkbox"> روانشناسی</label></li>
-            <li><label><input type="checkbox"> منطق</label></li>
-        </ul>
-        <div class="goal">🎯 هدف: جمع‌کردن کامل مباحث و تثبیت نکات مهم.</div>
-    </section>
+        <div class="section-heading">
+          <div><p class="eyebrow">OVERVIEW</p><h2>نمای کلی پیشرفت</h2></div>
+          <a href="#goals" class="text-link">همه اهداف <span>←</span></a>
+        </div>
+        <div class="overview-grid">
+          <article class="panel progress-panel">
+            <div class="panel-heading"><div><h3>پیشرفت کلی</h3><p>مجموع کارهای تکمیل‌شده در تمام اهداف</p></div><span class="mini-badge" id="progressBadge">شروع مسیر</span></div>
+            <div class="big-progress"><div class="progress-ring" id="progressRing"><div><strong id="ringPercent">۰٪</strong><small>پیشرفت</small></div></div></div>
+            <div class="progress-legend"><span><i class="legend-dot done"></i> انجام‌شده</span><span><i class="legend-dot todo"></i> باقی‌مانده</span></div>
+          </article>
+          <article class="panel focus-panel">
+            <div class="panel-heading"><div><h3>تمرکز این روزها</h3><p>اولویت‌هایی که خودت مشخص کرده‌ای</p></div><span class="focus-symbol">✦</span></div>
+            <div class="focus-item"><span class="focus-number">۰۱</span><div><strong>امتحانات دانشگاه</strong><small>اولویت فوری؛ امتحانات حداکثر تا یک ماه آینده</small></div></div>
+            <div class="focus-item"><span class="focus-number">۰۲</span><div><strong>آماده‌سازی دیدار اهواز</strong><small>هدف زمانی: دو تا سه ماه آینده</small></div></div>
+            <div class="focus-item"><span class="focus-number">۰۳</span><div><strong>شروع و استمرار باشگاه</strong><small>با برنامه‌ای متناسب با زمان امتحانات</small></div></div>
+          </article>
+        </div>
+      </section>
 
-    <section class="day day2">
-        <h2>🟧 روز دوم | جامعه‌شناسی + فلسفه + اقتصاد</h2>
-        <ul>
-            <li><label><input type="checkbox"> جامعه‌شناسی دوازدهم</label></li>
-            <li><label><input type="checkbox"> جامعه‌شناسی یازدهم</label></li>
-            <li><label><input type="checkbox"> جامعه‌شناسی دهم</label></li>
-            <li><label><input type="checkbox"> فلسفه ۱ — بخش اول</label></li>
-            <li><label><input type="checkbox"> اقتصاد — بخش اول</label></li>
-        </ul>
-        <div class="goal">🎯 هدف: مرور سریع + پیدا کردن نقاط ضعف.</div>
-    </section>
+      <section id="goals" class="page-section">
+        <div class="section-heading page-title">
+          <div><p class="eyebrow">YOUR GOALS</p><h2>هفت هدف اصلی من</h2><p class="section-subtitle">برای هر هدف، قدم‌های قابل انجام تعریف کن و بعد از انجامشان تیک بزن.</p></div>
+          <span class="count-pill">۷ هدف</span>
+        </div>
+        <div class="goals-grid" id="goalsGrid"></div>
+      </section>
 
-    <section class="day day3">
-        <h2>🟨 روز سوم | تاریخ + فلسفه + اقتصاد</h2>
-        <ul>
-            <li><label><input type="checkbox"> تاریخ دوازدهم</label></li>
-            <li><label><input type="checkbox"> تاریخ یازدهم</label></li>
-            <li><label><input type="checkbox"> تاریخ دهم</label></li>
-            <li><label><input type="checkbox"> فلسفه دوازدهم</label></li>
-            <li><label><input type="checkbox"> فلسفه ۲ — بخش دوم</label></li>
-            <li><label><input type="checkbox"> اقتصاد — بخش دوم</label></li>
-        </ul>
-        <div class="goal">🎯 هدف: تکمیل مباحث باقی‌مانده و تثبیت مطالب.</div>
-    </section>
+      <section id="tasks" class="page-section">
+        <div class="section-heading page-title">
+          <div><p class="eyebrow">DAILY ACTIONS</p><h2>برنامه و کارها</h2><p class="section-subtitle">کارهای کوچک روزانه یا هفتگی را اینجا ثبت کن.</p></div>
+        </div>
+        <div class="panel task-panel">
+          <form id="taskForm" class="task-form">
+            <label class="sr-only" for="taskInput">عنوان کار جدید</label>
+            <input id="taskInput" type="text" maxlength="100" placeholder="مثلاً: مرور جزوه درس امروز..." required>
+            <select id="taskCategory" aria-label="دسته‌بندی کار">
+              <option value="دانشگاه">دانشگاه</option><option value="باشگاه">باشگاه</option><option value="پیج‌ها">پیج‌ها</option><option value="شخصی">شخصی</option>
+            </select>
+            <button class="primary-button form-submit" type="submit">افزودن کار <span>＋</span></button>
+          </form>
+          <div class="task-toolbar"><div class="filter-tabs" role="group" aria-label="فیلتر کارها"><button class="filter-tab active" data-filter="all" type="button">همه</button><button class="filter-tab" data-filter="todo" type="button">انجام‌نشده</button><button class="filter-tab" data-filter="done" type="button">انجام‌شده</button></div><span id="taskSummary" class="muted-text">هنوز کاری ثبت نشده</span></div>
+          <ul id="taskList" class="task-list"></ul>
+          <div id="emptyTasks" class="empty-state"><span>✦</span><strong>هنوز کاری ثبت نکردی</strong><p>اولین قدم کوچک رو اضافه کن.</p></div>
+        </div>
+      </section>
 
-    <section class="day day4">
-        <h2>🟩 روز چهارم | علوم و فنون + عربی</h2>
-        <ul>
-            <li><label><input type="checkbox"> تاریخ ادبیات</label></li>
-            <li><label><input type="checkbox"> سبک‌شناسی</label></li>
-            <li><label><input type="checkbox"> آرایه‌ها</label></li>
-            <li><label><input type="checkbox"> قرابت معنایی</label></li>
-            <li><label><input type="checkbox"> عربی — جمع‌بندی مباحث موردنیاز</label></li>
-        </ul>
-        <div class="goal">🎯 هدف: بستن پرونده مباحث مهم ادبیات و عربی.</div>
-    </section>
+      <section id="semesters" class="page-section">
+        <div class="section-heading page-title">
+          <div><p class="eyebrow">ACADEMIC PLAN</p><h2>مسیر تحصیلی من</h2><p class="section-subtitle">برای دو ترم تحصیلی، برنامه و وضعیتت را جداگانه پیگیری کن.</p></div>
+        </div>
+        <div class="semester-grid">
+          <article class="panel semester-card">
+            <div class="semester-top"><span class="semester-icon">۱</span><span class="mini-badge">ترم اول</span></div>
+            <h3>پایه‌سازی و امتحانات</h3><p>مطالعه منظم، آمادگی امتحانات و تلاش برای بهترین نمرات.</p>
+            <label for="semesterOne">درصد پیشرفت ترم اول</label>
+            <div class="range-row"><input id="semesterOne" type="range" min="0" max="100" value="0"><strong id="semesterOneValue">۰٪</strong></div>
+            <textarea id="semesterOneNotes" rows="3" placeholder="یادداشت‌های ترم اول..."></textarea>
+          </article>
+          <article class="panel semester-card">
+            <div class="semester-top"><span class="semester-icon second">۲</span><span class="mini-badge">ترم دوم</span></div>
+            <h3>ادامه مسیر و نتیجه‌گیری</h3><p>حفظ نظم مطالعاتی و تکمیل موفقیت‌آمیز ترم دوم.</p>
+            <label for="semesterTwo">درصد پیشرفت ترم دوم</label>
+            <div class="range-row"><input id="semesterTwo" type="range" min="0" max="100" value="0"><strong id="semesterTwoValue">۰٪</strong></div>
+            <textarea id="semesterTwoNotes" rows="3" placeholder="یادداشت‌های ترم دوم..."></textarea>
+          </article>
+        </div>
+      </section>
 
-    <!-- آزمون‌ها -->
-    <section class="day exam">
-        <h2>🟦 روز پنجم | آزمون و تست</h2>
-        <ul>
-            <li><label><input type="checkbox"> ۲ تا ۳ کنکور</label></li>
-            <li><label><input type="checkbox"> ۱۰ تست ریاضی</label></li>
-            <li><label><input type="checkbox"> ۱۲ تست عربی — ترجمه</label></li>
-            <li><label><input type="checkbox"> ۱ آزمون کامل فرهنگیان — هوش</label></li>
-            <li><label><input type="checkbox"> تعلیم و تربیت</label></li>
-            <li><label><input type="checkbox"> تحلیل کامل آزمون</label></li>
-        </ul>
-        <div class="goal">⏱️ همه تست‌ها زمان‌دار</div>
-    </section>
-
-    <section class="day exam">
-        <h2>🟪 روز ششم | آزمون و تست</h2>
-        <ul>
-            <li><label><input type="checkbox"> ۲ تا ۳ کنکور</label></li>
-            <li><label><input type="checkbox"> ۱۰ تست ریاضی</label></li>
-            <li><label><input type="checkbox"> ۱۲ تست عربی — ترجمه</label></li>
-            <li><label><input type="checkbox"> آزمون فرهنگیان — هوش و تعلیم و تربیت</label></li>
-            <li><label><input type="checkbox"> تحلیل کامل</label></li>
-        </ul>
-        <div class="goal">⏱️ زمان‌دار + تحلیل کامل</div>
-    </section>
-
-    <section class="day exam">
-        <h2>🟫 روز هفتم | آزمون و تست</h2>
-        <ul>
-            <li><label><input type="checkbox"> ۲ تا ۳ کنکور</label></li>
-            <li><label><input type="checkbox"> ۱۰ تست ریاضی</label></li>
-            <li><label><input type="checkbox"> ۱۲ تست عربی — ترجمه</label></li>
-            <li><label><input type="checkbox"> آزمون فرهنگیان</label></li>
-            <li><label><input type="checkbox"> تحلیل کامل</label></li>
-        </ul>
-        <div class="goal">⏱️ زمان‌دار + تحلیل کامل</div>
-    </section>
-
-    <section class="day exam">
-        <h2>🟦 روز هشتم | آزمون و تست</h2>
-        <ul>
-            <li><label><input type="checkbox"> ۲ تا ۳ کنکور</label></li>
-            <li><label><input type="checkbox"> ۱۰ تست ریاضی</label></li>
-            <li><label><input type="checkbox"> ۱۲ تست عربی — ترجمه</label></li>
-            <li><label><input type="checkbox"> آزمون فرهنگیان</label></li>
-            <li><label><input type="checkbox"> تحلیل کامل</label></li>
-        </ul>
-        <div class="goal">⏱️ زمان‌دار + تحلیل کامل</div>
-    </section>
-
-    <section class="day final-day">
-        <h2>🟥 روز نهم | آخرین فشار</h2>
-        <ul>
-            <li><label><input type="checkbox"> ۲ تا ۳ کنکور</label></li>
-            <li><label><input type="checkbox"> ۱۰ تست ریاضی</label></li>
-            <li><label><input type="checkbox"> ۱۲ تست عربی — ترجمه</label></li>
-            <li><label><input type="checkbox"> آزمون کامل فرهنگیان</label></li>
-            <li><label><input type="checkbox"> هوش + تعلیم و تربیت</label></li>
-            <li><label><input type="checkbox"> تحلیل کامل</label></li>
-        </ul>
-        <div class="goal">🔥 آخرین فشار — تا خط پایان ادامه بده!</div>
-    </section>
-
-</main>
-
-<section class="rules">
-    <h2>⚠️ قوانین طلایی</h2>
-    <p>🚫 تست شانسی ممنوع</p>
-    <p>⏱️ تست‌ها حتماً زمان‌دار</p>
-    <p>🔍 تحلیل تست اجباری</p>
-    <p>😌 اگر آزمون خراب شد، ناامید نشو؛ اشتباهاتت را پیدا کن و یاد بگیر.</p>
-</section>
-
-<section class="motivation">
-    <h2>🔥 الان وقت ترسیدن نیست</h2>
-    <p>تو قرار نیست گذشته را جبران کنی.</p>
-    <p>قرار است از همین لحظه بهترین عملکرد ممکن خودت را بسازی.</p>
-
-    <div class="maede">
-        ❤️ برای آینده‌ات بجنگ.<br>
-        ❤️ برای قبولی بجنگ.<br>
-        ❤️ به خاطر مائده کم نیار.<br>
-        ❤️ اما بیشتر از همه، برای آینده‌ای بجنگ که خودت به آن افتخار کنی.
-    </div>
-
-    <h1>«من انجامش می‌دم؛ به خاطر مائده ❤️»</h1>
-    <h2>🔥 فقط ۹ روز!</h2>
-</section>
-
-<button id="reset">🔄 پاک کردن تیک‌ها</button>
-
-<script src="script.js"></script>
+      <footer class="footer"><span>مسیر من · نسخه شخصی</span><span>پیشرفت، نه کمال‌گرایی.</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
 </body>
-</html>
+    </html>
+    
